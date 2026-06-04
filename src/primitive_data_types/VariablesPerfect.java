@@ -41,14 +41,14 @@ public class VariablesPerfect {
         } else {
             System.out.println("wrong float value");
         }
-        
+
         if (sc.hasNextDouble()) {
             double number6 = sc.nextDouble();
             System.out.println(number6);
         } else {
             System.out.println("wrong double value");
         }
-        
+
         sc.nextLine();
 
         if (sc.hasNextLine()) {
@@ -61,12 +61,12 @@ public class VariablesPerfect {
             if (text1.length() > 1) {
                 System.out.println("need one symbol");
             } else if (text1.length() == 1) {
-            char c = text1.charAt(0);
-            System.out.println(c);
-        } 
+                char c = text1.charAt(0);
+                System.out.println(c);
+            }
         }
-        
+
         sc.close();
 
-        }
-        }
+    }
+}

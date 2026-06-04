@@ -8,7 +8,7 @@ public class FromOneToTen {
 
         while (num <= 10) {
             System.out.println(num);
-            num ++;
+            num++;
         }
     }
 }

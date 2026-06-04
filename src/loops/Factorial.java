@@ -6,7 +6,7 @@ public class Factorial {
 
         int sum = 1;
 
-        for (int i = 1; i <=7; i++) {
+        for (int i = 1; i <= 7; i++) {
             sum *= i;
         }
         System.out.println(sum);

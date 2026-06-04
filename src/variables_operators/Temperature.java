@@ -8,6 +8,6 @@ public class Temperature {
         int fah;
         fah = ((cel * 9) / 5) + 32;
 
-        System.out.println(fah); 
+        System.out.println(fah);
     }
 }

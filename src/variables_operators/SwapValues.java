@@ -12,6 +12,6 @@ public class SwapValues {
         a = b;
         b = c;
 
-        System.out.println(a + " " + b); 
+        System.out.println(a + " " + b);
     }
 }
